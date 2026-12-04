@@ -28,7 +28,7 @@ public class TestingMP : MonoBehaviour
 public partial class PackUnit
 {
     [MemoryPackOrder(0)] public string name;
-    [MemoryPackOrder(1)] public object value;
+    // [MemoryPackOrder(1)] public object value;
     [MemoryPackOrder(2)] public int tag;
 }
 
